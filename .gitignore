@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.vite/
+.cache/
+
+# Environment files - secrets yahan hotay hain, GitHub par push na karo
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep example env safe to push
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / cache
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Testing / coverage
+coverage/
+
+# Optional local backups
+*.backup
+*.bak
+backup/
+backups/
+
+# Local data exports
+*.local.json
+zmt-dashboard-backup-*.json
+zmt-business-dashboard-*.xlsx
